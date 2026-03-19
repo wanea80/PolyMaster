@@ -1,0 +1,1 @@
+{"version":3,"file":"alertService.d.ts","sourceRoot":"","sources":["../../src/services/alertService.ts"],"names":[],"mappings":"AAGA,OAAO,EAAE,SAAS,EAAE,MAAM,gBAAgB,CAAC;AAC3C,OAAO,EAAE,cAAc,EAAE,MAAM,kBAAkB,CAAC;AAMlD,wBAAgB,iBAAiB,IAAI,IAAI,CAoBxC;AAED,wBAAsB,cAAc,CAClC,KAAK,EAAE,cAAc,EACrB,MAAM,EAAE,SAAS,GAAG,IAAI,GACvB,OAAO,CAAC,IAAI,CAAC,CA4Bf"}

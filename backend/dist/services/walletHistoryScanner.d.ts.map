@@ -1,0 +1,1 @@
+{"version":3,"file":"walletHistoryScanner.d.ts","sourceRoot":"","sources":["../../src/services/walletHistoryScanner.ts"],"names":[],"mappings":"AAsDA,wBAAsB,iBAAiB,CAAC,aAAa,EAAE,MAAM,GAAG,OAAO,CAAC;IACtE,WAAW,EAAE,MAAM,CAAC;IACpB,QAAQ,EAAE,MAAM,CAAC;CAClB,CAAC,CA+ND;AAiED,wBAAgB,eAAe,CAAC,OAAO,EAAE,MAAM,GAAG,OAAO,CAExD"}
